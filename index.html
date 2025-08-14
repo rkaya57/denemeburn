@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>LUNC Burn Hub</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>🔥 LUNC Burn Hub</h1>
+    <p>Real-time Terra Classic Burn & Stake Dashboard</p>
+  </header>
+
+  <main>
+    <section class="stats">
+      <div class="card">
+        <h2>Total Supply</h2>
+        <p id="totalSupply">Loading...</p>
+      </div>
+      <div class="card">
+        <h2>Burned (24h)</h2>
+        <p id="burn24h">Loading...</p>
+      </div>
+      <div class="card">
+        <h2>Burned (7d)</h2>
+        <p id="burn7d">Loading...</p>
+      </div>
+      <div class="card">
+        <h2>Total Burned</h2>
+        <p id="burnTotal">Loading...</p>
+      </div>
+      <div class="card">
+        <h2>Stake Ratio</h2>
+        <p id="stakeRatio">Loading...</p>
+      </div>
+      <div class="card">
+        <h2>Total Staked</h2>
+        <p id="stakedTotal">Loading...</p>
+      </div>
+    </section>
+
+    <section class="actions">
+      <button id="connectWallet">🔗 Connect Keplr Wallet</button>
+      <button id="burnNow" disabled>🔥 Burn 100,000 LUNC</button>
+    </section>
+
+    <section class="leaderboard">
+      <h2>🏆 Burn Leaderboard</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Address</th>
+            <th>Burned LUNC</th>
+          </tr>
+        </thead>
+        <tbody id="leaderboardBody">
+          <tr><td colspan="3">Loading...</td></tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>Made with ❤️ by the Terra Classic Community</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
